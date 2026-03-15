@@ -23,7 +23,7 @@ public class BaseTest {
         }
     }
 
-    @BeforeMethod(alwaysRun = true)
+    @BeforeMethod(alwaysRun = false)
     protected void setUp(Method method) {
 
         // Extent Report Initialization
